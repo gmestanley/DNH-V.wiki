@@ -7,6 +7,9 @@
 ###### ReceiveNetData()
  * Receives data from the other person in the connection.
 
-###### GetNetData()
+###### SetLocalNetData(string **data**)
+ * Sets the data that was recently saved by ReceiveNetData to a string specified in **data**.
+
+###### GetLocalNetData()
  * Returns any data that was recently saved by ReceiveNetData.
    - return type: string
